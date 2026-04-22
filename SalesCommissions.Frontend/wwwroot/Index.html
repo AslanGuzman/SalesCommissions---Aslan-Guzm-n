@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SalesCommissions | Portal de Ventas</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <i data-lucide="trending-up"></i>
+            <span>SalesCommissions</span>
+        </div>
+        <button class="theme-toggle" id="themeToggle" title="Cambiar tema">
+            <i data-lucide="sun" id="sunIcon"></i>
+            <i data-lucide="moon" id="moonIcon" style="display: none;"></i>
+        </button>
+    </nav>
+
+    <div class="container">
+        <div class="header-section">
+            <h1>Calculadora de Comisiones</h1>
+            <p class="subtitle">Gestiona y proyecta tus ganancias de ventas globales de forma profesional.</p>
+        </div>
+
+        <div class="card">
+            <h2><i data-lucide="form-input"></i> Datos de Venta</h2>
+            <div class="form-group">
+                <label for="country">País de Operación</label>
+                <select id="country">
+                    <option value="">-- Selecciona un país --</option>
+                    <option value="India">India (10% Commission)</option>
+                    <option value="US">Estados Unidos (15% Commission)</option>
+                    <option value="UK">Reino Unido (12% Commission)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="totalSales">Ventas Brutas Totales ($)</label>
+                <input type="number" id="totalSales" placeholder="Ej: 10000" min="0">
+            </div>
+
+            <div class="form-group">
+                <label for="discounts">Descuentos Aplicados ($)</label>
+                <input type="number" id="discounts" placeholder="Ej: 500" min="0">
+            </div>
+
+            <button id="calculateBtn">
+                <span id="btnText">Calcular Comisión</span>
+                <div class="spinner" id="spinner"></div>
+            </button>
+
+            <div class="error" id="error">
+                <i data-lucide="alert-circle"></i>
+                <span id="errorMessage"></span>
+            </div>
+        </div>
+
+        <div class="card result" id="resultCard" style="opacity: 0; pointer-events: none;">
+            <h2><i data-lucide="bar-chart-3"></i> Resumen de Resultados</h2>
+            <div class="result-row">
+                <span>Jurisdicción</span>
+                <strong id="resCountry">-</strong>
+            </div>
+            <div class="result-row">
+                <span>Base de Ventas Netas</span>
+                <strong id="resNetSales">$0.00</strong>
+            </div>
+            <div class="result-row">
+                <span>Tasa de Aplicación</span>
+                <strong id="resRate">0%</strong>
+            </div>
+            <div class="result-row highlight">
+                <span>Comisión Calculada</span>
+                <strong id="resAmount">$0.00</strong>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>

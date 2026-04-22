@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/API/">
+    <Project Path="SalesCommissions.API/SalesCommissions.API.csproj" Id="46e0ec27-7d67-40ca-a862-5a0baa9bd0b6" />
+  </Folder>
+  <Folder Name="/Application/">
+    <Project Path="SalesCommissions.Application/SalesCommissions.Application.csproj" Id="ba7258a7-48df-425b-8bd3-e623c633d372" />
+  </Folder>
+  <Folder Name="/Domain/">
+    <Project Path="SalesCommissions.Domain/SalesCommissions.Domain.csproj" Id="d52d0542-95f5-4bbc-af2c-c137fa8f649d" />
+  </Folder>
+  <Folder Name="/Infraestructure/">
+    <Project Path="SalesCommissions.Persistence/SalesCommissions.Persistence.csproj" Id="27f37f06-b07c-49c5-a47c-6e1b07acaa9c" />
+  </Folder>
+  <Folder Name="/Web/">
+    <Project Path="SalesCommissions.Frontend/SalesCommissions.Frontend.csproj" Id="d918bd0e-33e5-45c8-a7d9-ccfbddf1651a" />
+  </Folder>
+</Solution>

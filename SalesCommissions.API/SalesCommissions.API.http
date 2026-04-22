@@ -1,0 +1,6 @@
+@SalesCommissions.API_HostAddress = http://localhost:5105
+
+GET {{SalesCommissions.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
