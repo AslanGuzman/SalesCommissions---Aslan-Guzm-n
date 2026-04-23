@@ -12,9 +12,9 @@ Esta herramienta permite a los vendedores calcular de forma rápida su comisión
 
 | País | Tasa de comisión | Fórmula |
 |------|-----------------|---------|
-| India | 10% | (Ventas - Descuentos) x 0.10 |
-| Estados Unidos | 15% | (Ventas - Descuentos) x 0.15 |
-| Reino Unido | 12% | (Ventas - Descuentos) x 0.12 |
+| India | 10% | (Ventas - Descuentos) × 0.10 |
+| Estados Unidos | 15% | (Ventas - Descuentos) × 0.15 |
+| Reino Unido | 12% | (Ventas - Descuentos) × 0.12 |
 
 ---
 
@@ -25,27 +25,27 @@ El proyecto está organizado en 5 proyectos que representan las 3 capas de la ar
 ```
 SalesCommissions/
 ├── SalesCommissions.Domain/         <- Entidades del negocio
-├── SalesCommissions.Application/    <- Logica de negocio y casos de uso
+├── SalesCommissions.Application/    <- Lógica de negocio y casos de uso
 ├── SalesCommissions.Persistence/    <- Acceso a datos con Entity Framework
 ├── SalesCommissions.API/            <- Endpoints HTTP (ASP.NET Core)
 └── SalesCommissions.Frontend/       <- Interfaz de usuario (HTML/CSS/JS)
 ```
 
-### Capa de presentacion
+### Capa de presentación
 
-Contiene el Frontend (HTML/CSS/JS) que el usuario ve e interactua, y el Controller de la API que recibe y responde las peticiones HTTP.
+Contiene el Frontend (HTML/CSS/JS) que el usuario ve e interactúa, y el Controller de la API que recibe y responde las peticiones HTTP.
 
-### Capa de logica de negocio
+### Capa de lógica de negocio
 
-Contiene `CommissionService` que aplica la formula `(Ventas - Descuentos) x Tasa` usando las reglas de comision por pais consultadas desde la base de datos.
+Contiene `CommissionService` que aplica la fórmula `(Ventas - Descuentos) × Tasa` usando las reglas de comisión por país consultadas desde la base de datos.
 
 ### Capa de datos
 
-Contiene `CountryRuleRepository` y `AppDbContext` que se comunican con SQL Server para leer las reglas de comision registradas por pais.
+Contiene `CountryRuleRepository` y `AppDbContext` que se comunican con SQL Server para leer las reglas de comisión registradas por país.
 
 ---
 
-## Tecnologias
+## Tecnologías
 
 - Backend: C# con ASP.NET Core Web API (.NET 8)
 - Frontend: HTML5, CSS3, JavaScript
@@ -54,7 +54,7 @@ Contiene `CountryRuleRepository` y `AppDbContext` que se comunican con SQL Serve
 
 ---
 
-## Instalacion y ejecucion local
+## Instalación y ejecución local
 
 ### Requisitos previos
 
@@ -71,7 +71,7 @@ git clone https://github.com/TUUSUARIO/SalesCommissions.git
 cd SalesCommissions
 ```
 
-**2. Configura la cadena de conexion**
+**2. Configura la cadena de conexión**
 
 Abre `SalesCommissions.API/appsettings.json` y ajusta el servidor si es necesario:
 
@@ -92,16 +92,16 @@ Add-Migration InitialCreate -StartupProject SalesCommissions.API
 Update-Database -StartupProject SalesCommissions.API
 ```
 
-Esto crea automaticamente la base de datos `SalesCommissionsDB` e inserta los registros de India, US y UK.
+Esto crea automáticamente la base de datos `SalesCommissionsDB` e inserta los registros de India, US y UK.
 
 **4. Ejecuta ambos proyectos**
 
-En Visual Studio configura el inicio multiple:
-- Click derecho en la solucion -> Propiedades
-- Proyectos de inicio multiples -> Pon en Iniciar: `SalesCommissions.API` y `SalesCommissions.Frontend`
+En Visual Studio configura el inicio múltiple:
+- Click derecho en la solución → Propiedades
+- Proyectos de inicio múltiples → Pon en Iniciar: `SalesCommissions.API` y `SalesCommissions.Frontend`
 - Presiona F5
 
-**5. Abre la aplicacion**
+**5. Abre la aplicación**
 
 - Frontend: https://localhost:7203
 - API: https://localhost:7202/api/commissions/calculate
@@ -110,7 +110,7 @@ En Visual Studio configura el inicio multiple:
 
 ## API Reference
 
-### Calcular comision
+### Calcular comisión
 
 ```
 POST /api/commissions/calculate
@@ -142,7 +142,7 @@ Response:
 
 ## Base de datos
 
-La tabla `CountryRules` almacena las reglas de comision por pais:
+La tabla `CountryRules` almacena las reglas de comisión por país:
 
 ```sql
 SELECT * FROM CountryRules;
@@ -156,5 +156,5 @@ SELECT * FROM CountryRules;
 
 ## Autor
 
-Desarrollado como proyecto academico - Programacion II
-Instituto Tecnologico de Las Americas (ITLA)
+Desarrollado como proyecto académico — Programación II
+Instituto Tecnológico de Las Américas (ITLA)
